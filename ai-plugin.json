@@ -9,10 +9,10 @@
   },
   "api": {
     "type": "openapi",
-    "url": "https://<YOUR-GITHUB-USER>.github.io/freshthoughts-llms-plugin/openapi.yaml",
+    "url": "https://<shivanshbatraa>.github.io/fresh_llms/openapi.yaml",
     "is_user_authenticated": false
   },
-  "logo_url": "https://freshthoughts.shop/path/to/logo.png",
+  "logo_url": "https://cdn.shopify.com/s/files/1/0670/3130/2188/files/7BC282A3-3A5E-483D-9D08-DAED72134E58.jpg?v=1742024457",
   "contact_email": "shivanshbatra23@gmail.com",
   "legal_info_url": "https://freshthoughts.shop/policies/terms-of-service"
 }

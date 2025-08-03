@@ -1,0 +1,19 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Fresh Thoughts Store",
+  "name_for_model": "fresh_thoughts",
+  "description_for_human": "Browse Fresh Thoughts’ eco-friendly notebooks, leather bags, and bar sets.",
+  "description_for_model": "Plugin to browse Fresh Thoughts’ product catalog and collections via llms.txt.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://<YOUR-GITHUB-USER>.github.io/freshthoughts-llms-plugin/openapi.yaml",
+    "is_user_authenticated": false
+  },
+  "logo_url": "https://freshthoughts.shop/path/to/logo.png",
+  "contact_email": "shivanshbatra23@gmail.com",
+  "legal_info_url": "https://freshthoughts.shop/policies/terms-of-service"
+}
+

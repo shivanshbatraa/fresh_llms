@@ -1,0 +1,19 @@
+openapi: 3.0.1
+info:
+  title: Fresh Thoughts llms.txt
+  version: "1.0"
+servers:
+  - url: https://freshthoughts.shop
+paths:
+  /llms.txt:
+    get:
+      summary: Fetch site index for LLMs
+      description: Returns the llms.txt contents listing products & collections.
+      responses:
+        "200":
+          description: OK
+          content:
+            text/plain:
+              schema:
+                type: string
+
